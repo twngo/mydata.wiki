@@ -78,83 +78,94 @@ A data using service can be authorised to fetch and use personal data from one o
 授權資料使用服務以向資料來源取得與使用個人資料
 
 #### PERSONAL DATA OPERATOR
-#### 個資營運者
+#### 個資操作者
 
 A Personal Data Operator enables individuals to securely access, manage and use their personal data, as well as to control the flow of personal data with, and between, data sources and data using services. Individuals can be their own operator. In other cases, operators are not using the information itself, but enabling connectivity and secure sharing of data between the other roles in the ecosystem.
 
-個資營運者讓個人安全地取得、管理和使用自己的個資以及掌控資料使用服務與個資營運商之間的個資流向。個人可以由自己來擔任個資營運者。而其它的案例中，個資營運者本身不使用這些資訊，但促進本生態體系中不同關係者的連結和安全共享資料。
-
+個資操作者讓個人安全地取得、管理和使用自己的個資以及掌控資料使用服務與個資來源之間的個資流向。個人可以由來擔任自己個資的操盤手。而其它的案例中，個資操作者本身不使用這些資訊，但能串起本生態體系中不同關係者的連結和安全共享資料。
 
 ### 3. MYDATA PRINCIPLES: WHAT WE WANT TO ACHIEVE
 ### 3. MYDATA 原則：欲達成的目標 
 
 In order to produce the shifts that are needed for a human-centric approach to personal data, we commit to working towards and advocating the following principles:
+
 為促成以人為核心的個資轉變，我們致力提倡以下原則：
 
 #### 3.1 HUMAN-CENTRIC CONTROL OF PERSONAL DATA
-#### 3.1 以人為核心的個資掌控
+#### 3.1 以人為中心的個資掌控
 
 Individuals should be empowered actors in the management of their personal lives both online and offline. They should be provided with the practical means to understand and effectively control who has access to data about them and how it is used and shared.
-個人應為賦權有力的行為者來管理自己個人上線和離線的私人生活。他們應被授權實際方式以理解和有效地控制誰可以接近其個人資料以及這些個資如何地使用和分享。
+
+個人應被賦予權利和力量，以管理自己個人線上和離線的私人生活。他們應被提供實際方式，來理解和有效地控制誰可以接近其個人資料以及這些個資如何地使用和分享。
 
 We want privacy, data security and data minimisation to become standard practice in the design of applications. We want organisations to enable individuals to understand privacy policies and how to activate them. We want individuals to be empowered to give, deny or revoke their consent to share data based on a clear understanding of why, how and for how long their data will be used. Ultimately, we want the terms and conditions for using personal data to become negotiable in a fair way between individuals and organisations.
-隱私、資料安全和資料探勘需成為設計應用的標準實踐。組織需要能讓個人理解隱私政策以及如何地活用這些政策。在明確的理解個人資料為何、如何、以及使用時效的基礎上，個人能被賦權以授予、否決或撒銷對資料分享的同意。最終，個資使用的條件和情況能在公正的方式下由個人和組織來進行討論協議。
+
+隱私、資料安全和資料探勘需成為設計應用的標準實踐。組織需要能讓個人理解隱私政策以及如何地活用這些政策。在明確的理解個人資料為何、如何、以及使用時效的基礎上，個人才真正有力量來授予、否決或撒銷對資料分享的同意。最終，個資使用的條件和情況能在公正的方式下由個人和組織來進行討論協議。
 
 #### 3.2 INDIVIDUAL AS THE POINT OF INTEGRATION
-#### 3.2 個人為整合的核心
+#### 3.2 個人為整合的中心點
 
 The value of personal data grows exponentially with their diversity; however, so does the threat to privacy. This contradiction can be solved if individuals become the “hubs” where, or through which cross-referencing of personal data happens.
-個人資料的價值隨著其多樣化而呈倍數成長，但同時也對隱私造成越來越大的威脅。如果個人能夠成為自己個資的「樞鈕」或多方參考，以上的矛盾有可能解決。
+
+個人資料的價值隨著其多樣化而呈倍數成長，但同時也對隱私造成越來越大的威脅。如果個人能夠成為自己個資的「樞鈕」來收受各方請求，以上的矛盾或有可能解決。
 
 By making it possible for individuals to have a 360-degree view of their data and act as their “point of integration”, we want to enable a new generation of tools and services that provide deep personalisation and create new data-based knowledge, without compromising privacy nor adding to the amount of personal data in circulation.
-讓個人有機會進行對自身資料與行為全方位檢視，作為整合的中心，讓新世代的工具和服務可以提供深入的個人化與創立嶄新的資料基礎知識，而 不致傷害隱私或增加個資流傳的數量。
+
+讓個人有機會進行對自身資料與行為全方位檢視，作為整合的中心，讓新世代的工具和服務可以提供深入的個人化與創立嶄新的資料基礎知識，而不致傷害隱私或增加個資流傳的數量。
 
 #### 3.3 INDIVIDUAL EMPOWERMENT
 #### 3.3 個人的培力
 
 In a data-driven society, as in any society, individuals should not just be seen as customers or users of pre-defined services and applications. They should be considered free and autonomous agents, capable of setting and pursuing their own goals. They should have agency and initiative.
+
 資料驅動的社會中，如同任何社會，個人不應該只是被視為已先定義服務或應用的客戶或使用者而已。個人應被看待為自由自主的代理人，有能力來設定和追求自身的目標，有自己的支持和動機。
 
 We want individuals to be able to securely manage their personal data in their own preferred way. We intend to help individuals have the tools, skills and assistance to transform their personal data into useful information, knowledge and autonomous decision-making. We believe that these are the preconditions for fair and beneficial data-based relationships.
+
 個人能夠安全地以所偏好的方式來管理自己的個資。我們要協助讓人人都有工具、技巧和必要的協助來將自身的資料轉換成有用的資訊、知識和自主的決策。我們深信這些才是一個公平而有利的資料關係的先決條件。
 
 #### 3.4 PORTABILITY: ACCESS AND RE-USE
-#### 3.4 移動性: 可及和一再利用
+#### 3.4 輕巧移動: 可及和再利用
 
 The portability of personal data, that allows individuals to obtain and reuse their personal data for their own purposes and across different services, is the key to make the shift from data in closed silos to data which become reusable resources. Data portability should not be merely a legal right, but combined with practical means.
-個資的移動，讓個人可依自身目的和不同服務需求來取得和重覆使用個資，這正是讓資料從放在封閉孤倉轉換成為一再使用的資源。資料的移動性不應只是法律上的權利而是結合了實用的方式。
+個資的輕巧移動，讓個人可依自身目的和不同服務需求來取得和重覆使用個資，這正是讓資料從放在封閉孤倉轉換成能一再使用的資源。資料的移動性不應只是法律上的權利，而是結合了實用的方式。
 
 We want to empower individuals to effectively port their personal data, both by downloading it to their personal devices, and by transmitting it to other services. We intend to help Data Sources make these data available securely and easily, in a structured, commonly-used and machine-readable format. This applies to all personal data regardless of the legal basis (contract, consent, legitimate interest, etc.) of data collection, with possible exceptions for enriched data.
-我們希望能賦權個體有效地轉接自己的資料，不管是下載到自己的備設還是將其送到其它的服務。協助資料來源讓這些資料以一種結構式、共用以及機器可讀的格式，更為安全、容易取得。這原則適用於所有個人資料而無關其資料收集的法律依據（合約、同意、法定利益等等），也有可能創造豐富資料的可能例外。
+
+我們希望能賦權個體有效地轉接自己的資料，不管是下載到自己的備設還是將其送到其它的服務。協助資料來源讓這些資料以一種結構式、共用以及機器可讀的格式，更為安全、容易取得。這原則適用於所有個人資料而無關其資料收集的法律依據（合約、同意、法定利益等等），也有可能創造意料之外的豐富資料。
 
 
 #### 3.5 TRANSPARENCY AND ACCOUNTABILITY
-#### 3.5 透明和問責
+#### 3.5 透明和課責
 
 Organisations that use a person’s data should say what they do with them and why, and should do what they say. They should take responsibility for intended, as well as unintended, consequences of holding and using personal data, including, but not limited to, security incidents, and allow individuals to call them out on this responsibility.
+
 使用個人資料的組織應表明他們如何處理資料，其原因和方式，也應確實依所說的來做。組織要負起負任，不管是有意還是無意，這些手上資料的後果，包括安全事件以及讓個人可以要求負責。
 
 We want to make sure that privacy terms and policies reflect reality, in ways that allow people to make informed choices beforehand and can be verified during and after operations. We want to allow individuals to understand how and why decisions based on their data are made. We want to create easy to use and safe channels for individuals to see and control what happens to their data, to alert them of possible issues, and to challenge algorithm-based decisions.
+
 確保隱私條件和政策反應現實，讓人們可以事先作出知情的選擇，並在操作期間或結束後進行查驗。個人可以理解自己的資料如何和為何作出此決定。我們希望為個人創造一個方便使用與安全的管道，來查看和掌控其個資的情況，收到必要的問題提醒以及可以挑戰基於電腦演算的決定。
 
 #### 3.6 INTEROPERABILITY
 #### 3.6 互通
 
 The purpose of interoperability is to decrease friction in the data flow from data sources to data using services, while eliminating the possibilities of data lock-in. It should be achieved by continuously driving towards common business practices and technical standards.
-互通的目的是為了減少資料來源者到資料使用服務之間流動的磨擦，其可能降低資料被鎖死的機會。不斷地以共同商業實踐和技術標準，才能達成此目標。
+
+互通的目的是為了減少資料來源者到資料使用服務之間流動的磨擦，以降低資料被鎖死的機會。不斷地精錬共同商業實踐和技術標準，才能達成此目標。
 
 In order to maximise the positive effects of open ecosystems, we will continuously work towards interoperability of data, open APIs, protocols, applications and infrastructure, so that all personal data are portable and reusable, without losing user control. We will build upon commonly accepted standards, ontologies, libraries and schemas, or help develop new ones if necessary.
+
 為了讓開放生態系統能最大的正向效應，我們會持續地推動資料的互通性、開放 APIs、應用程式和基礎設施，好讓所有的個人資料都能在不讓出個人控制權下進行移動、重覆使用。我們希望建立一個共同可接受的標準、本體、資源庫和模式，以及必要時協助開發新品。
  
-
 ### 4. ACTIONS: WHAT SHOULD HAPPEN NOW
-### 4. 行動：現在該做點什麼 
+### 4. 行動：現在該做什麼 
 
 Sign the Declaration, as an individual and/or as an organisation. This Declaration is written in the future tense: if your organisation isn’t quite there, but is committed to moving into this direction, it should still sign it!
 Comment on the Declaration. This Declaration will evolve over time, based on your ideas and practical experience. There will be an initial review after 6 months.
-簽署本宣言，不管是以個人身份還是以組織。宣言以未來時態寫成，如果貴單位還未開始但有心朝此方向前進，就簽署它吧。
+
+請簽署本宣言，不管是以個人身份還是以組織。宣言以未來時態寫成，如果貴單位還未開始，但有心朝此方向前進，就簽署它吧。
 歡迎提出評論，宣言會隨參與者的理念和實際經驗而不斷進化，六個月後將有初次重新檢視的機會。
 
-
 Use the Declaration to further your own projects and intentions. Base your trust framework, or your terms of services, on it. Use it to lobby and convince clients, partners, stakeholders etc.
+
 在專案或計畫上參考此宣言，不管是信任框架是服務條款。利用它來遊說和說服客戶、伙伴和利益關係者等等。
