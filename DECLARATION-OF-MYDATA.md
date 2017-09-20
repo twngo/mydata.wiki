@@ -1,6 +1,19 @@
-DECLARATION OF MYDATA PRINCIPLES
-====
-MYDATA 原則宣言
+_We are entrepreneurs, activists, academics, listed corporations, public agencies, and developers. For years, we’ve been using different words for what we do – MyData, Self Data, VRM (Vendor Relationship Management), Internet of Me, PIMS (Personal Information Management Services) etc, while sharing a common goal: to empower individuals with their personal data, thus helping them and their communities develop knowledge, make informed decisions, and interact more consciously and efficiently with each other as well as with organisations._
+
+_我們是一群企業家，行動者、學者、上市公司、公營機構和開發人員。多年來，我們雖各自使用不同的語言來描述我們所做的事  MyData, Self Data, VRM (Vendor Relationship Management), Internet of Me, PIMS (Personal Information Management Services) 等等，但我們共享了一個共同的目標：䐥權個人來使用自己的個人資料，以協助他們和其社群能夠發展知識、做出充份知情的決定，以及在組織當中更具自知地和他人有效地互動。_
+
+_Together, in recent years, we have formed a network whose participants share experience, develop common projects, meet at the MyData conference, and take part in collective endeavours towards a human-centric approach to personal data._
+
+_近來我們已組成了網絡，讓彼此分享經驗　、發展計案，在 MyData 會議上碰面交流以及投入集體共同的努力來建立一套以人為中心的個人資料方式。　_
+
+_It is now time to take this work out in the world and prove its potential impact on individuals, society, and the economy. Today, we believe it is time to publicly assert the values that drive us – and call on those who share those values to act upon them. Join us in reversing the paradigm of personal data. Join us in creating the MyData movement._
+
+_現在是時候把行動推向全世界，證明此事對於個體、社會和經濟等潛在的影響衝擊。今天起，公開地討論辯護這些驅策我們行動的價值，並呼籲抱持相同理念的人一起來行動。加入我們來扭轉改變個人資料模式，加入這場 MyData 的運動。_
+
+
+# DECLARATION OF MYDATA PRINCIPLES
+
+### MYDATA 原則宣言
 (v1.0) 第一版
 
 https://mydata.org/declaration/
