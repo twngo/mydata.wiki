@@ -4,7 +4,7 @@ _我們是一群企業家，行動者、學者、上市公司、公營機構和�
 
 _Together, in recent years, we have formed a network whose participants share experience, develop common projects, meet at the MyData conference, and take part in collective endeavours towards a human-centric approach to personal data._
 
-_近來我們已組成了網絡，讓彼此分享經驗、發展計畫，在 MyData 會議上碰面交流以及投入集體共同的努力來建立一套以人為主的個人資料方式。　_
+_近來我們已組成了網絡，讓彼此分享經驗、發展計畫，在 MyData 會議上碰面交流以及投入集體共同的努力來建立一套以人為主的個人資料方式。_
 
 _It is now time to take this work out in the world and prove its potential impact on individuals, society, and the economy. Today, we believe it is time to publicly assert the values that drive us – and call on those who share those values to act upon them. Join us in reversing the paradigm of personal data. Join us in creating the MyData movement._
 
